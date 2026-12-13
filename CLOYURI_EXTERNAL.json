@@ -1,0 +1,10 @@
+{
+  "bootctrl/aidl/fuzzer/fuzzer.cpp": {
+    "bytes": 781,
+    "sha256": "529264003287bea83a4c54f1280f7b51fe123fc362eda9e5232606240d09c576"
+  },
+  "sm8850/audio/graphservices/spf/api/modules/tts_module_calibration_api.h": {
+    "bytes": 10797,
+    "sha256": "925865cad7417a71c2eea6b9939c5b2330660b56e74b8c8eb53d38d9c237fb54"
+  }
+}
